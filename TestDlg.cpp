@@ -24,6 +24,10 @@ CTestDlg::~CTestDlg()
 void CTestDlg::DoDataExchange(CDataExchange* pDX)
 {
 	CSCThemeDlg::DoDataExchange(pDX);
+	DDX_Control(pDX, IDC_STATIC0, m_static0);
+	DDX_Control(pDX, IDC_EDIT0, m_edit0);
+	DDX_Control(pDX, IDC_TREE, m_tree);
+	DDX_Control(pDX, IDC_LIST, m_list);
 }
 
 
@@ -40,6 +44,12 @@ BOOL CTestDlg::OnInitDialog()
 	CSCThemeDlg::OnInitDialog();
 
 	// TODO:  여기에 추가 초기화 작업을 추가합니다.
+	m_resize.Create(this);
+	m_resize.Add(IDOK, 100, 100, 0, 0);
+	m_resize.Add(IDCANCEL, 100, 100, 0, 0);
+	m_resize.Add(IDC_TREE, 0, 0, 0, 100);
+	m_resize.Add(IDC_LIST, 0, 0, 100, 100);
+
 	set_color_theme(CSCColorTheme::color_theme_dark_gray);
 	set_system_buttons(this, SC_MINIMIZE, SC_MAXIMIZE, SC_CLOSE);
 	//set_target_wnd(GetParent());
@@ -47,6 +57,9 @@ BOOL CTestDlg::OnInitDialog()
 	set_titlebar_font_size(9);
 	//set_titlebar_height(32);
 	set_titlebar_icon(IDR_MAINFRAME, 16, 16);
+
+	m_tree.set_as_shell_treectrl(&m_shell_imglist);
+	m_list.set_as_shell_listctrl(&m_shell_imglist);
 
 	RestoreWindowPosition(&theApp, this, _T("TestDlg"), false);
 

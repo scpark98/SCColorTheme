@@ -16,6 +16,12 @@
     <Filter Include="Common">
       <UniqueIdentifier>{f581c0b8-d06a-49e2-9f36-730314d2d333}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Common\CVtListCtrlEx">
+      <UniqueIdentifier>{5ad314dc-6bc3-46de-8f2b-0ca9729701d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\CSCMenuBar">
+      <UniqueIdentifier>{4df4ae4d-228b-40aa-b10b-c5896d21966f}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="SCColorTheme.h">
@@ -60,6 +66,45 @@
     <ClInclude Include="..\Common\CWnd\WndShadow\WndShadow.h">
       <Filter>Common</Filter>
     </ClInclude>
+    <ClInclude Include="..\Common\CStatic\SCStatic\SCStatic.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CEdit\SCEdit\SCEdit.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CTreeCtrl\SCTreeCtrl\SCTreeCtrl.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CListCtrl\CVtListCtrlEx\list_data.h">
+      <Filter>Common\CVtListCtrlEx</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CListCtrl\CVtListCtrlEx\VtListCtrlEx.h">
+      <Filter>Common\CVtListCtrlEx</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CListCtrl\CVtListCtrlEx\HeaderCtrlEx.h">
+      <Filter>Common\CVtListCtrlEx</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CButton\GdiButton\GdiButton.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\system\ShellImageList\ShellImageList.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ui\theme\theme.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\ui\theme\ThemeLib.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CMenu\CSCMenuBar\SCMenuBar.h">
+      <Filter>Common\CSCMenuBar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CMenu\CSCMenuBar\SCMenuButton.h">
+      <Filter>Common\CSCMenuBar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Common\CMenu\CSCMenuBar\SCMenu.h">
+      <Filter>Common\CSCMenuBar</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="SCColorTheme.cpp">
@@ -95,6 +140,42 @@
     <ClCompile Include="..\Common\CWnd\WndShadow\WndShadow.cpp">
       <Filter>Common</Filter>
     </ClCompile>
+    <ClCompile Include="..\Common\CStatic\SCStatic\SCStatic.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CEdit\SCEdit\SCEdit.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CTreeCtrl\SCTreeCtrl\SCTreeCtrl.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CListCtrl\CVtListCtrlEx\VtListCtrlEx.cpp">
+      <Filter>Common\CVtListCtrlEx</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CListCtrl\CVtListCtrlEx\HeaderCtrlEx.cpp">
+      <Filter>Common\CVtListCtrlEx</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CListCtrl\CVtListCtrlEx\list_data.cpp">
+      <Filter>Common\CVtListCtrlEx</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CButton\GdiButton\GdiButton.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\system\ShellImageList\ShellImageList.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\ui\theme\theme.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CMenu\CSCMenuBar\SCMenuBar.cpp">
+      <Filter>Common\CSCMenuBar</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CMenu\CSCMenuBar\SCMenuButton.cpp">
+      <Filter>Common\CSCMenuBar</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Common\CMenu\CSCMenuBar\SCMenu.cpp">
+      <Filter>Common\CSCMenuBar</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="SCColorTheme.rc">
@@ -110,5 +191,10 @@
     <Image Include="res\SCColorTheme.ico">
       <Filter>리소스 파일</Filter>
     </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\Common\CListCtrl\CVtListCtrlEx\readme.txt">
+      <Filter>Common\CVtListCtrlEx</Filter>
+    </Text>
   </ItemGroup>
 </Project>
